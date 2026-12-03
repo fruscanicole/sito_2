@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Studio Lumen — idee, immagini e progetti digitali."
+    />
+    <title>Studio Lumen — Idee in movimento</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Manrope", sans-serif;
+      }
+
+      .mono {
+        font-family: "DM Mono", monospace;
+      }
+
+      .work-image img {
+        transition: transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+
+      .work-image:hover img {
+        transform: scale(1.045);
+      }
+
+      ::selection {
+        color: #141414;
+        background: #d7fb59;
+      }
+    </style>
+  </head>
+  <body class="bg-[#111210] text-[#f4f2eb] antialiased">
+    <!-- Schermata di caricamento -->
+    <div
+      id="loader"
+      class="fixed inset-0 z-[100] flex items-center justify-center bg-[#d7fb59] text-[#111210]"
+      aria-label="Caricamento in corso"
+    >
+      <div class="text-center">
+        <p class="mono text-xs uppercase tracking-[0.3em]">Studio Lumen</p>
+        <p class="mt-4 text-5xl font-extrabold tracking-[-0.08em] sm:text-7xl">
+          LU<span class="text-white">.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Navigazione -->
+    <header class="absolute inset-x-0 top-0 z-20 px-6 py-6 sm:px-10 lg:px-16">
+      <nav class="mx-auto flex max-w-[1440px] items-center justify-between">
+        <a
+          href="#inizio"
+          class="text-sm font-extrabold tracking-[-0.06em] transition-colors hover:text-[#d7fb59]"
+          aria-label="Studio Lumen, inizio"
+          >LUMEN<span class="text-[#d7fb59]">®</span></a
+        >
+        <span class="mono hidden text-[10px] uppercase tracking-[0.2em] text-white/50 sm:block"
+          >Independent creative studio · Milano</span
+        >
+        <a
+          href="#contatti"
+          class="group flex items-center gap-3 text-xs transition-colors hover:text-[#d7fb59]"
+        >
+          Parliamone
+          <span
+            class="grid size-8 place-items-center rounded-full border border-white/30 transition-all group-hover:border-[#d7fb59] group-hover:bg-[#d7fb59] group-hover:text-[#111210]"
+            aria-hidden="true"
+            >↗</span
+          >
+        </a>
+      </nav>
+    </header>
+
+    <main id="inizio" class="relative isolate overflow-hidden">
+      <!-- Tracciato SVG: DrawSVG segue lo scroll in entrambe le direzioni -->
+      <svg
+        class="pointer-events-none absolute inset-0 z-0 h-full w-full"
+        viewBox="0 0 1000 3600"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          id="draw-line"
+          d="M 880 0 C 900 250 760 310 720 510 C 660 800 960 900 810 1120 C 660 1340 230 1230 170 1500 C 100 1800 750 1830 840 2080 C 930 2340 340 2340 250 2600 C 160 2860 780 2890 840 3130 C 890 3330 650 3450 600 3600"
+          fill="none"
+          stroke="#d7fb59"
+          stroke-width="2"
+          opacity="0.75"
+        />
+      </svg>
+
+      <!-- Sezione 1: apertura -->
+      <section
+        class="relative z-10 flex min-h-[100svh] flex-col justify-end px-6 pb-12 pt-32 sm:px-10 sm:pb-16 lg:px-16 lg:pb-20"
+      >
+        <div class="mx-auto w-full max-w-[1440px]">
+          <p class="reveal mono mb-7 text-[10px] uppercase tracking-[0.24em] text-[#d7fb59] sm:text-xs">
+            Idee in movimento — dal 2018
+          </p>
+          <h1 class="reveal max-w-6xl text-[clamp(4rem,13.3vw,12rem)] font-extrabold leading-[0.78] tracking-[-0.095em]">
+            DIAMO<br />
+            <span class="text-[#d7fb59]">FORMA</span> ALLE<br />
+            IDEE<span class="text-[#d7fb59]">.</span>
+          </h1>
+          <div class="mt-12 flex flex-col gap-8 border-t border-white/20 pt-5 sm:flex-row sm:items-end sm:justify-between">
+            <p class="max-w-sm text-sm leading-6 text-white/65 sm:text-base">
+              Un piccolo studio creativo per progetti digitali con qualcosa da
+              dire. Strategia, design e storie che restano.
+            </p>
+            <a
+              href="#progetti"
+              class="group inline-flex w-fit items-center gap-3 text-xs uppercase tracking-[0.15em] transition-colors hover:text-[#d7fb59]"
+            >
+              Scopri i progetti
+              <span class="transition-transform group-hover:translate-y-1" aria-hidden="true">↓</span>
+            </a>
+          </div>
+          <p class="mono mt-14 text-[9px] uppercase tracking-[0.2em] text-white/35 sm:mt-20">
+            Scorri per esplorare
+          </p>
+        </div>
+      </section>
+
+      <!-- Sezione 2: due progetti e due immagini -->
+      <section
+        id="progetti"
+        class="relative z-10 px-6 py-24 sm:px-10 sm:py-32 lg:px-16 lg:py-40"
+      >
+        <div class="mx-auto max-w-[1440px]">
+          <div class="mb-14 flex flex-col justify-between gap-6 sm:mb-20 sm:flex-row sm:items-end">
+            <div>
+              <p class="mono mb-5 text-[10px] uppercase tracking-[0.22em] text-[#d7fb59]">01 — Selezione</p>
+              <h2 class="reveal text-5xl font-bold leading-[0.95] tracking-[-0.075em] sm:text-7xl lg:text-8xl">
+                Un mondo<br />da scoprire<span class="text-[#d7fb59]">.</span>
+              </h2>
+            </div>
+            <p class="max-w-xs text-sm leading-6 text-white/55">
+              Due idee, due direzioni diverse. Un unico obiettivo: lasciare il
+              segno.
+            </p>
+          </div>
+
+          <div class="grid gap-12 md:grid-cols-12 md:items-start md:gap-8">
+            <a href="#contatti" class="work-image group block md:col-span-7">
+              <div class="relative overflow-hidden bg-[#262823]">
+                <img
+                  src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=85"
+                  alt="Paesaggio montano immerso nella luce del tramonto"
+                  class="aspect-[1.14/1] w-full object-cover"
+                  loading="lazy"
+                />
+                <span class="absolute right-5 top-5 grid size-11 place-items-center rounded-full bg-[#d7fb59] text-lg text-[#111210] transition-transform group-hover:rotate-45"
+                  aria-hidden="true">↗</span
+                >
+              </div>
+              <div class="mt-4 flex items-start justify-between gap-4">
+                <div>
+                  <p class="mono mb-2 text-[9px] uppercase tracking-[0.2em] text-white/45">Identità · Campagna</p>
+                  <h3 class="text-2xl font-semibold tracking-[-0.06em] sm:text-3xl">Alpine State</h3>
+                </div>
+                <span class="mt-1 text-xs text-white/45">2025</span>
+              </div>
+            </a>
+
+            <a href="#contatti" class="work-image group block md:col-span-5 md:mt-32">
+              <div class="relative overflow-hidden bg-[#262823]">
+                <img
+                  src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1400&q=85"
+                  alt="Onde morbide che si infrangono su una spiaggia"
+                  class="aspect-[0.95/1] w-full object-cover"
+                  loading="lazy"
+                />
+                <span class="absolute right-5 top-5 grid size-11 place-items-center rounded-full bg-[#d7fb59] text-lg text-[#111210] transition-transform group-hover:rotate-45"
+                  aria-hidden="true">↗</span
+                >
+              </div>
+              <div class="mt-4 flex items-start justify-between gap-4">
+                <div>
+                  <p class="mono mb-2 text-[9px] uppercase tracking-[0.2em] text-white/45">Direzione artistica · Web</p>
+                  <h3 class="text-2xl font-semibold tracking-[-0.06em] sm:text-3xl">Tide Journal</h3>
+                </div>
+                <span class="mt-1 text-xs text-white/45">2024</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sezione 3: manifesto e contatto -->
+      <section
+        id="contatti"
+        class="relative z-10 flex min-h-[90svh] flex-col justify-between px-6 py-24 sm:px-10 sm:py-32 lg:px-16 lg:py-40"
+      >
+        <div class="mx-auto w-full max-w-[1440px]">
+          <p class="mono mb-8 text-[10px] uppercase tracking-[0.22em] text-[#d7fb59]">02 — Il nostro approccio</p>
+          <h2 class="reveal max-w-6xl text-5xl font-bold leading-[0.95] tracking-[-0.075em] sm:text-7xl lg:text-[7.5rem]">
+            Le idee migliori<br />
+            <span class="text-white/35">non stanno ferme.</span>
+          </h2>
+          <div class="mt-12 grid gap-8 border-t border-white/20 pt-6 sm:mt-16 sm:grid-cols-2">
+            <p class="max-w-md text-sm leading-7 text-white/60 sm:text-base">
+              Crediamo nella curiosità, nel fare domande e nel provare strade
+              nuove. Trasformiamo intuizioni in esperienze digitali essenziali,
+              riconoscibili e piene di vita.
+            </p>
+            <div class="sm:justify-self-end">
+              <p class="mono mb-4 text-[9px] uppercase tracking-[0.2em] text-white/40">Hai un progetto in mente?</p>
+              <a
+                href="mailto:ciao@studiolumen.it"
+                class="group inline-flex items-center gap-4 text-2xl font-semibold tracking-[-0.06em] transition-colors hover:text-[#d7fb59] sm:text-4xl"
+              >
+                Facciamolo succedere
+                <span class="grid size-10 place-items-center rounded-full border border-white/30 text-base transition-all group-hover:rotate-45 group-hover:border-[#d7fb59] group-hover:bg-[#d7fb59] group-hover:text-[#111210]" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <p class="mono mx-auto mt-20 w-full max-w-[1440px] text-[9px] uppercase tracking-[0.2em] text-white/35">
+          Continua a scorrere — il resto lo immaginiamo insieme
+        </p>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 border-t border-white/15 bg-[#111210] px-6 py-8 sm:px-10 lg:px-16">
+      <div class="mx-auto flex max-w-[1440px] flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+        <a href="#inizio" class="text-sm font-extrabold tracking-[-0.06em]">
+          LUMEN<span class="text-[#d7fb59]">®</span>
+        </a>
+        <p class="mono text-[9px] uppercase tracking-[0.15em] text-white/45">
+          Milano, Italia · © 2026 Studio Lumen
+        </p>
+        <a
+          href="mailto:ciao@studiolumen.it"
+          class="w-fit text-xs transition-colors hover:text-[#d7fb59]"
+          >Scrivici <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </footer>
+
+    <!-- Animazioni: titoli ripetuti in entrata e linea legata allo scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://assets.codepen.io/16327/DrawSVGPlugin3.min.js"></script>
+    <script>
+      gsap.registerPlugin(ScrollTrigger, DrawSVGPlugin);
+
+      gsap.utils.toArray(".reveal").forEach((title) => {
+        const animation = gsap.fromTo(
+          title,
+          { y: 48, opacity: 0 },
+          { y: 0, opacity: 1, duration: 0.9, ease: "power3.out", paused: true }
+        );
+
+        ScrollTrigger.create({
+          trigger: title,
+          start: "top 86%",
+          onEnter: () => animation.restart(),
+          onEnterBack: () => animation.restart(),
+        });
+      });
+
+      gsap.fromTo(
+        "#draw-line",
+        { drawSVG: "0%" },
+        {
+          drawSVG: "100%",
+          ease: "none",
+          scrollTrigger: {
+            trigger: "#inizio",
+            start: "top top",
+            end: "bottom bottom",
+            scrub: 1,
+          },
+        }
+      );
+
+      // Il loader si chiude tre secondi dopo il caricamento completo.
+      window.addEventListener("load", () => {
+        setTimeout(() => {
+          gsap.to("#loader", {
+            autoAlpha: 0,
+            duration: 0.7,
+            ease: "power2.inOut",
+            onComplete: () => document.querySelector("#loader").remove(),
+          });
+        }, 3000);
+      });
+    </script>
+  </body>
+</html>
